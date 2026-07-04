@@ -33,6 +33,20 @@ h4 {
     padding: 10px;
 }
 
+#about {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
 
+#about ul {
+    list-style-type: disc;
+    margin: 0;
+    padding: 0;
+}
+
+#about li {
+    padding: 5px;
+}
 
 
